@@ -1,0 +1,123 @@
+/* Thiết lập Font chữ và Background */
+body {
+    font-family: 'Open Sans', sans-serif; /* Sử dụng font hiện đại */
+    background-color: #f4f7f6; /* Màu nền nhẹ cho Dashboard */
+}
+
+/* Tùy chỉnh Sidebar */
+#sidebar {
+    height: 100vh;
+    position: fixed;
+    border-right: 1px solid #e9ecef;
+}
+
+.sidebar-link {
+    color: #495057;
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent; /* Tạo hiệu ứng thanh bên */
+}
+
+.sidebar-link.active,
+.sidebar-link:hover {
+    color: #007bff;
+    background-color: #e9ecef;
+    border-left-color: #007bff; /* Màu chủ đạo */
+}
+
+/* Tiêu đề chính */
+.custom-heading {
+    color: #343a40;
+    font-weight: 700;
+    border-bottom: 3px solid #007bff;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* 📊 Card Thống kê (Stat Card) */
+.stat-card {
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden; /* Quan trọng cho hiệu ứng */
+}
+
+.stat-card:hover {
+    transform: translateY(-5px); /* Hiệu ứng nhấc nhẹ */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Hiệu ứng Icon Bounce (CSS3 Animation) */
+.icon-bounce {
+    animation: bounce 2s infinite ease-in-out;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+/* 📋 Bảng Sản Phẩm */
+.product-table-card {
+    border-radius: 15px;
+    overflow: hidden; /* Cắt góc bo tròn cho bảng bên trong */
+}
+
+.table-hover > tbody > tr:hover > * {
+    background-color: #e3f2fd; /* Màu nền nhẹ khi hover */
+    transition: background-color 0.3s;
+}
+
+/* Tùy chỉnh Badge Trạng thái */
+.status-badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+/* Nút Hành Động trong bảng */
+.action-btn {
+    border-radius: 50%; /* Nút tròn */
+    width: 35px;
+    height: 35px;
+    padding: 0;
+    transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+    transform: scale(1.1); /* Hiệu ứng phóng to khi hover */
+}
+
+/* Nút Thêm Sản Phẩm (Header Card) */
+.custom-add-btn {
+    background-color: #17a2b8; /* Màu Teal */
+    border-color: #17a2b8;
+    transition: background-color 0.3s;
+}
+
+.custom-add-btn:hover {
+    background-color: #117a8b;
+    border-color: #117a8b;
+}
+
+/* Tùy chỉnh Modal */
+.modal-header.bg-primary {
+    background-color: #007bff !important;
+}
+.btn-close-white {
+    filter: invert(1);
+}
+
+
+/* Điều chỉnh cho màn hình nhỏ */
+@media (max-width: 768px) {
+    #sidebar {
+        position: static;
+        height: auto;
+    }
+    main {
+        padding-top: 20px;
+    }
+}
